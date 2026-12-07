@@ -1,0 +1,893 @@
+Child_ID,Barangay,Age_Months,Sex,Birth_Weight_kg,Immunization_Status,Monthly_Household_Income_PHP,Household_Size,Exclusive_Breastfeeding,Nutritional_Status,Data_Year
+C0001,Sampaguita,30,Female,3.46,Complete,5594,9,Yes,Normal,2023
+C0002,Others,19,Male,2.71,Incomplete,11854,6,Yes,Normal,2025
+C0003,Anilao,50,Male,2.09,Complete,23284,4,No,Normal,2025
+C0004,Anilao,42,Male,2.58,Incomplete,15640,4,Yes,Normal,2023
+C0005,Poblacion,23,Male,2.39,Incomplete,3975,3,Yes,Severe,2025
+C0006,Poblacion,29,Female,2.94,Incomplete,7864,7,Yes,Normal,2025
+C0007,Sampaguita,49,Female,3.32,Complete,9754,6,Yes,Normal,2023
+C0008,San Teodoro,51,Female,3.48,Complete,6674,4,Yes,Normal,2023
+C0009,Anilao,3,Female,2.94,Complete,7836,9,No,Normal,2023
+C0010,San Teodoro,53,Female,3.01,Complete,7736,8,Yes,Normal,2023
+C0011,Poblacion,48,Male,3.12,Complete,2991,5,No,Moderate,2025
+C0012,San Teodoro,33,Male,2.69,Complete,12418,5,Yes,Normal,2023
+C0013,Others,6,Female,3.21,Complete,13627,6,Yes,Normal,2023
+C0014,Poblacion,9,Male,3.78,Incomplete,19052,5,Yes,Normal,2025
+C0015,Sampaguita,29,Male,2.39,Complete,3152,5,Yes,Normal,2025
+C0016,Sampaguita,23,Female,3.46,Incomplete,10114,7,Yes,Normal,2024
+C0017,Anilao,50,Male,3.31,Complete,14667,7,Yes,Normal,2024
+C0018,Sampaguita,13,Female,3.39,Complete,8796,5,Yes,Normal,2023
+C0019,Anilao,54,Female,3.47,Complete,5068,4,No,Normal,2025
+C0020,Anilao,26,Male,4.5,Complete,3852,7,No,Severe,2024
+C0021,Poblacion,10,Male,2.83,Complete,16416,6,Yes,Normal,2023
+C0022,San Teodoro,15,Female,2.96,Incomplete,4248,5,Yes,Normal,2024
+C0023,San Teodoro,46,Male,2.31,Incomplete,4847,5,Yes,Severe,2025
+C0024,Sampaguita,5,Female,2.87,Complete,21052,3,No,Normal,2025
+C0025,Anilao,7,Male,3.28,Complete,3226,9,No,Normal,2024
+C0026,Anilao,40,Female,2.63,Complete,11828,5,Yes,Normal,2024
+C0027,Sampaguita,17,Male,2.46,Complete,10671,6,No,Moderate,2023
+C0028,Others,25,Female,2.53,Complete,8657,6,Yes,Normal,2024
+C0029,Sampaguita,19,Male,2.14,Incomplete,10658,4,No,Moderate,2024
+C0030,Others,42,Female,4.06,Complete,3921,4,Yes,Normal,2025
+C0031,Poblacion,20,Male,3.07,Complete,8449,3,Yes,Normal,2024
+C0032,Anilao,3,Male,2.31,Complete,13331,8,Yes,Normal,2024
+C0033,Sampaguita,51,Female,2.83,Complete,10312,5,Yes,Normal,2024
+C0034,Poblacion,47,Male,3.06,Incomplete,8296,6,No,Moderate,2024
+C0035,Sampaguita,2,Male,2.75,Complete,3570,8,Yes,Normal,2024
+C0036,Sampaguita,55,Male,2.7,Complete,6749,6,Yes,Normal,2025
+C0037,Poblacion,29,Female,3.06,Complete,19151,5,No,Normal,2023
+C0038,Anilao,3,Male,2.39,Complete,15009,7,No,Moderate,2024
+C0039,Sampaguita,13,Female,2.9,Complete,11695,8,Yes,Normal,2025
+C0040,Anilao,42,Male,2.45,Incomplete,9222,8,No,Severe,2025
+C0041,Poblacion,41,Female,2.36,Incomplete,14377,8,Yes,Severe,2024
+C0042,Anilao,51,Male,3.1,Incomplete,11467,5,Yes,Normal,2024
+C0043,Poblacion,27,Male,2.42,Complete,5072,5,Yes,Normal,2023
+C0044,Poblacion,6,Male,2.6,Complete,11665,4,Yes,Normal,2024
+C0045,Poblacion,52,Female,2.88,Incomplete,13085,5,Yes,Normal,2024
+C0046,Poblacion,0,Male,3.38,Complete,4255,6,Yes,Normal,2023
+C0047,Anilao,50,Female,2.75,Incomplete,14847,3,Yes,Normal,2023
+C0048,Poblacion,13,Male,3.18,Complete,5228,5,No,Normal,2024
+C0049,Sampaguita,26,Male,2.17,Incomplete,13679,3,Yes,Normal,2024
+C0050,Others,26,Male,2.36,Complete,8573,8,Yes,Moderate,2023
+C0051,San Teodoro,33,Male,3.67,Complete,10064,4,Yes,Normal,2025
+C0052,Others,23,Female,2.93,Complete,4438,7,No,Normal,2025
+C0053,San Teodoro,10,Female,2.71,Complete,14863,8,Yes,Normal,2024
+C0054,Poblacion,2,Female,2.33,Complete,7618,7,Yes,Normal,2025
+C0055,Others,31,Female,2.67,Incomplete,6563,4,Yes,Normal,2023
+C0056,San Teodoro,58,Female,3.01,Complete,16443,8,Yes,Normal,2023
+C0057,San Teodoro,21,Male,2.77,Complete,6280,6,No,Normal,2023
+C0058,San Teodoro,42,Male,3.08,Complete,9734,6,Yes,Normal,2024
+C0059,Sampaguita,7,Male,2.73,Complete,19797,4,Yes,Normal,2023
+C0060,Others,56,Male,2.45,Complete,6220,5,Yes,Moderate,2024
+C0061,San Teodoro,12,Female,4.13,Complete,4847,4,Yes,Normal,2025
+C0062,San Teodoro,25,Female,2.79,Complete,8862,7,No,Normal,2025
+C0063,Others,4,Male,2.84,Complete,6408,5,No,Normal,2023
+C0064,Others,41,Female,3.05,Complete,7589,6,Yes,Normal,2025
+C0065,Sampaguita,3,Female,2.84,Incomplete,5554,3,Yes,Normal,2023
+C0066,Poblacion,24,Female,4.03,Complete,5554,5,Yes,Normal,2023
+C0067,Others,0,Female,3.04,Incomplete,2701,7,No,Moderate,2023
+C0068,San Teodoro,7,Female,3.29,Complete,3910,5,Yes,Normal,2025
+C0069,Anilao,49,Female,2.99,Incomplete,9279,4,Yes,Normal,2024
+C0070,Sampaguita,57,Female,3.66,Complete,8720,4,No,Normal,2023
+C0071,San Teodoro,5,Male,3.66,Complete,10928,5,Yes,Normal,2023
+C0072,Sampaguita,59,Male,2.89,Complete,16521,4,No,Normal,2025
+C0073,San Teodoro,52,Male,2.31,Complete,5127,5,No,Moderate,2023
+C0074,Poblacion,1,Female,3.13,Complete,8210,3,Yes,Normal,2023
+C0075,Others,30,Female,1.94,Complete,6222,5,Yes,Normal,2024
+C0076,San Teodoro,47,Female,2.92,Complete,11152,6,No,Normal,2023
+C0077,Poblacion,17,Female,3.39,Complete,5566,3,Yes,Normal,2023
+C0078,Sampaguita,29,Male,2.97,Complete,11457,5,Yes,Normal,2024
+C0079,San Teodoro,26,Female,2.45,Complete,4269,5,Yes,Normal,2025
+C0080,Poblacion,10,Male,3.92,Complete,9648,8,No,Normal,2025
+C0081,Sampaguita,27,Male,3.25,Complete,9979,7,Yes,Normal,2023
+C0082,Sampaguita,56,Female,2.41,Complete,15902,5,Yes,Normal,2023
+C0083,Sampaguita,0,Male,2.06,Complete,11535,7,Yes,Severe,2025
+C0084,Poblacion,17,Male,2.33,Complete,14072,6,No,Severe,2025
+C0085,Others,42,Female,3.38,Complete,9741,9,No,Normal,2024
+C0086,Anilao,19,Female,2.76,Complete,5861,3,Yes,Normal,2024
+C0087,Poblacion,5,Female,3.18,Complete,5333,6,No,Normal,2023
+C0088,Others,58,Female,2.89,Incomplete,9524,8,No,Moderate,2024
+C0089,Poblacion,45,Male,3.13,Complete,5730,9,Yes,Normal,2023
+C0090,Anilao,23,Female,2.56,Complete,4722,6,No,Normal,2025
+C0091,Others,26,Male,3.62,Incomplete,2602,7,No,Severe,2023
+C0092,San Teodoro,57,Female,2.71,Complete,4887,4,No,Normal,2024
+C0093,Anilao,13,Male,2.81,Complete,4916,4,Yes,Normal,2023
+C0094,Anilao,0,Male,3.04,Incomplete,3756,5,No,Moderate,2025
+C0095,Others,51,Male,3.23,Incomplete,13033,5,Yes,Normal,2025
+C0096,San Teodoro,8,Male,2.79,Complete,3481,7,Yes,Normal,2025
+C0097,Anilao,22,Female,2.63,Complete,9004,7,Yes,Normal,2024
+C0098,Sampaguita,34,Female,2.81,Complete,9307,7,Yes,Moderate,2024
+C0099,Anilao,45,Male,4.0,Incomplete,6199,7,No,Severe,2023
+C0100,Poblacion,34,Male,1.92,Complete,5368,4,Yes,Moderate,2024
+C0101,Sampaguita,8,Female,3.14,Complete,7180,5,No,Normal,2023
+C0102,Sampaguita,30,Female,2.97,Complete,13371,7,Yes,Normal,2024
+C0103,Anilao,58,Female,2.34,Incomplete,12901,4,No,Moderate,2023
+C0104,Poblacion,46,Female,2.28,Incomplete,6941,5,No,Severe,2025
+C0105,Poblacion,15,Female,2.53,Complete,7306,3,Yes,Normal,2023
+C0106,Others,38,Female,2.25,Complete,16564,7,Yes,Normal,2025
+C0107,Anilao,25,Female,2.72,Complete,5105,7,Yes,Normal,2024
+C0108,San Teodoro,28,Male,2.99,Complete,8667,5,Yes,Normal,2024
+C0109,Poblacion,24,Male,2.95,Complete,13781,8,Yes,Normal,2024
+C0110,Poblacion,13,Female,2.02,Incomplete,16728,6,Yes,Moderate,2024
+C0111,Sampaguita,51,Female,2.2,Complete,4892,8,Yes,Normal,2024
+C0112,Poblacion,3,Male,3.72,Complete,11007,6,Yes,Normal,2023
+C0113,Sampaguita,28,Male,2.27,Complete,8657,8,Yes,Normal,2025
+C0114,Anilao,18,Female,2.51,Complete,3284,4,No,Normal,2025
+C0115,San Teodoro,1,Female,3.56,Complete,5078,5,Yes,Moderate,2024
+C0116,San Teodoro,8,Female,2.51,Complete,11765,4,Yes,Normal,2025
+C0117,Poblacion,44,Female,2.82,Complete,8365,4,Yes,Normal,2025
+C0118,Anilao,37,Male,3.38,Incomplete,8570,9,Yes,Normal,2025
+C0119,San Teodoro,3,Female,3.53,Complete,4481,8,Yes,Normal,2023
+C0120,San Teodoro,46,Male,3.15,Incomplete,7457,9,No,Normal,2023
+C0121,Others,35,Female,2.6,Complete,11806,4,No,Normal,2024
+C0122,Anilao,47,Male,1.8,Complete,14686,5,No,Moderate,2024
+C0123,Sampaguita,1,Female,2.59,Complete,11733,5,Yes,Normal,2025
+C0124,San Teodoro,48,Female,3.0,Complete,10259,5,Yes,Normal,2025
+C0125,Others,44,Female,2.68,Complete,6336,5,Yes,Normal,2023
+C0126,San Teodoro,21,Male,2.69,Complete,32898,5,Yes,Normal,2023
+C0127,Anilao,46,Male,3.11,Complete,13283,5,Yes,Normal,2023
+C0128,Sampaguita,57,Male,2.56,Complete,2898,5,Yes,Normal,2025
+C0129,Anilao,59,Male,2.15,Complete,5193,5,No,Severe,2024
+C0130,Others,35,Male,2.68,Complete,9418,4,No,Normal,2024
+C0131,Others,2,Male,2.9,Complete,4898,7,Yes,Normal,2023
+C0132,Poblacion,48,Male,3.15,Complete,14863,5,Yes,Normal,2023
+C0133,Poblacion,23,Male,2.76,Complete,9992,6,No,Normal,2025
+C0134,Sampaguita,58,Female,2.87,Complete,10046,4,Yes,Normal,2025
+C0135,San Teodoro,12,Male,2.36,Complete,6981,4,Yes,Normal,2023
+C0136,Poblacion,43,Female,2.62,Complete,23255,6,Yes,Normal,2024
+C0137,Others,23,Female,2.57,Complete,9044,4,Yes,Normal,2025
+C0138,San Teodoro,46,Male,2.44,Complete,5114,5,Yes,Normal,2025
+C0139,Poblacion,43,Female,2.69,Incomplete,3458,6,Yes,Normal,2023
+C0140,Anilao,48,Female,3.55,Incomplete,10104,5,Yes,Moderate,2024
+C0141,Sampaguita,27,Male,2.63,Complete,7540,8,Yes,Normal,2023
+C0142,Poblacion,45,Female,2.84,Complete,4552,4,No,Normal,2025
+C0143,Sampaguita,42,Female,1.95,Incomplete,10441,6,Yes,Moderate,2024
+C0144,Sampaguita,55,Female,3.0,Complete,5565,5,Yes,Normal,2025
+C0145,Others,16,Female,3.48,Complete,4764,8,No,Moderate,2024
+C0146,Poblacion,18,Male,2.9,Incomplete,8067,6,Yes,Normal,2025
+C0147,Poblacion,24,Female,3.06,Complete,4698,6,Yes,Normal,2023
+C0148,Sampaguita,34,Male,3.1,Complete,8352,3,No,Normal,2025
+C0149,Anilao,35,Female,3.42,Complete,4293,4,Yes,Normal,2025
+C0150,Sampaguita,20,Female,2.8,Complete,5467,6,Yes,Normal,2023
+C0151,San Teodoro,45,Female,2.81,Complete,27691,5,No,Normal,2023
+C0152,Sampaguita,36,Male,3.29,Complete,5155,4,Yes,Normal,2024
+C0153,Sampaguita,54,Male,2.62,Complete,9261,4,No,Normal,2023
+C0154,San Teodoro,16,Male,2.66,Complete,35000,6,Yes,Normal,2025
+C0155,San Teodoro,31,Male,2.67,Complete,8293,3,No,Normal,2023
+C0156,Poblacion,51,Female,2.95,Complete,7049,5,No,Normal,2024
+C0157,Anilao,24,Male,2.71,Complete,3679,8,Yes,Severe,2024
+C0158,Poblacion,27,Male,3.52,Complete,12779,6,No,Moderate,2025
+C0159,San Teodoro,25,Male,2.78,Incomplete,2410,5,No,Moderate,2025
+C0160,Anilao,59,Male,2.51,Incomplete,3814,7,No,Severe,2023
+C0161,Anilao,41,Male,3.51,Incomplete,7653,4,No,Normal,2023
+C0162,San Teodoro,17,Female,3.38,Complete,19418,3,Yes,Normal,2023
+C0163,Poblacion,46,Male,3.75,Complete,24317,7,Yes,Normal,2023
+C0164,San Teodoro,46,Female,3.26,Complete,16100,6,Yes,Normal,2023
+C0165,San Teodoro,47,Female,2.35,Complete,9361,3,Yes,Normal,2025
+C0166,Anilao,20,Female,3.67,Incomplete,6115,7,Yes,Severe,2023
+C0167,Poblacion,6,Female,3.32,Complete,10722,7,No,Normal,2023
+C0168,Poblacion,37,Female,2.39,Complete,17432,9,Yes,Moderate,2024
+C0169,Sampaguita,46,Female,2.67,Complete,7524,5,Yes,Normal,2025
+C0170,Poblacion,27,Male,2.17,Incomplete,15236,4,Yes,Severe,2025
+C0171,San Teodoro,46,Female,2.95,Complete,4178,6,Yes,Normal,2023
+C0172,Anilao,6,Male,2.33,Complete,8488,7,Yes,Moderate,2025
+C0173,Poblacion,35,Male,3.08,Complete,7057,8,No,Normal,2023
+C0174,San Teodoro,40,Female,1.73,Complete,10577,7,Yes,Severe,2023
+C0175,Anilao,26,Female,3.36,Complete,6530,7,Yes,Severe,2023
+C0176,Others,57,Female,3.59,Complete,5959,8,Yes,Moderate,2025
+C0177,Poblacion,56,Male,2.97,Incomplete,8194,4,Yes,Normal,2023
+C0178,Poblacion,14,Male,2.21,Incomplete,6616,3,Yes,Normal,2025
+C0179,Anilao,49,Female,2.39,Complete,4944,4,No,Moderate,2025
+C0180,San Teodoro,6,Female,3.17,Complete,2418,5,Yes,Normal,2024
+C0181,Poblacion,11,Female,1.54,Complete,20634,6,Yes,Normal,2024
+C0182,Others,4,Female,3.15,Complete,3004,4,Yes,Normal,2023
+C0183,Anilao,57,Female,2.09,Complete,7057,5,No,Normal,2025
+C0184,Poblacion,41,Female,2.57,Complete,8296,6,Yes,Normal,2025
+C0185,Anilao,54,Female,2.53,Complete,18349,6,No,Normal,2024
+C0186,Sampaguita,57,Male,2.79,Complete,7110,6,Yes,Normal,2023
+C0187,Others,23,Female,3.05,Complete,8869,4,No,Normal,2023
+C0188,Others,6,Female,2.56,Complete,8610,7,No,Normal,2024
+C0189,Poblacion,20,Female,2.89,Complete,11478,7,Yes,Normal,2024
+C0190,Poblacion,10,Female,2.1,Incomplete,16355,5,Yes,Moderate,2024
+C0191,Poblacion,13,Male,2.81,Incomplete,5757,7,Yes,Normal,2024
+C0192,Anilao,47,Male,2.19,Complete,7868,7,Yes,Moderate,2024
+C0193,Anilao,14,Male,2.78,Complete,3340,5,Yes,Normal,2025
+C0194,Sampaguita,23,Female,2.74,Complete,3506,6,Yes,Normal,2023
+C0195,Anilao,54,Male,2.85,Complete,4089,7,No,Normal,2023
+C0196,Others,54,Female,2.84,Complete,3417,5,Yes,Normal,2023
+C0197,Sampaguita,6,Male,2.71,Incomplete,12018,8,Yes,Severe,2023
+C0198,Poblacion,41,Male,3.16,Complete,8843,5,Yes,Normal,2025
+C0199,Others,57,Male,2.46,Complete,5072,4,Yes,Moderate,2024
+C0200,Sampaguita,46,Male,2.79,Incomplete,29547,7,No,Normal,2023
+C0201,Poblacion,43,Male,2.75,Incomplete,9475,6,No,Normal,2024
+C0202,Others,56,Male,3.18,Complete,15097,6,Yes,Normal,2025
+C0203,San Teodoro,5,Female,2.73,Complete,11443,8,Yes,Normal,2024
+C0204,Anilao,23,Female,2.57,Incomplete,6537,4,Yes,Moderate,2024
+C0205,San Teodoro,20,Male,3.57,Complete,6686,4,No,Normal,2025
+C0206,Sampaguita,6,Female,2.59,Incomplete,12024,6,Yes,Normal,2025
+C0207,Sampaguita,7,Female,2.13,Complete,8971,6,Yes,Moderate,2024
+C0208,Poblacion,8,Male,3.62,Complete,21802,6,Yes,Normal,2025
+C0209,San Teodoro,35,Male,2.64,Complete,12781,8,Yes,Normal,2025
+C0210,Poblacion,55,Female,2.82,Complete,11975,4,Yes,Normal,2024
+C0211,Others,31,Male,2.76,Complete,5702,8,Yes,Normal,2025
+C0212,Others,31,Female,2.77,Incomplete,5038,7,Yes,Moderate,2023
+C0213,San Teodoro,29,Male,2.65,Complete,5365,5,Yes,Normal,2024
+C0214,Others,13,Male,1.99,Incomplete,26788,6,Yes,Severe,2023
+C0215,Others,18,Female,2.9,Complete,4879,3,Yes,Normal,2023
+C0216,Anilao,59,Male,3.9,Complete,4577,5,Yes,Normal,2024
+C0217,San Teodoro,9,Female,3.23,Incomplete,12076,8,No,Normal,2024
+C0218,Poblacion,9,Male,2.97,Complete,5973,5,Yes,Normal,2025
+C0219,Poblacion,45,Female,2.63,Complete,7949,6,Yes,Normal,2025
+C0220,Sampaguita,6,Male,2.28,Complete,2371,5,Yes,Severe,2025
+C0221,Anilao,23,Male,2.42,Complete,8342,6,Yes,Normal,2023
+C0222,Others,11,Male,2.42,Incomplete,8278,4,No,Moderate,2023
+C0223,Poblacion,44,Male,2.24,Incomplete,6278,7,Yes,Severe,2025
+C0224,Anilao,2,Female,3.53,Complete,6932,5,No,Normal,2025
+C0225,Anilao,43,Female,2.84,Complete,7929,7,Yes,Normal,2023
+C0226,Sampaguita,25,Male,2.48,Complete,11107,5,Yes,Normal,2024
+C0227,Others,44,Female,2.78,Complete,6100,5,No,Normal,2024
+C0228,Poblacion,21,Female,3.59,Complete,12619,5,Yes,Normal,2023
+C0229,San Teodoro,3,Female,3.18,Complete,14089,7,Yes,Normal,2023
+C0230,Anilao,50,Male,3.39,Incomplete,6080,8,No,Normal,2025
+C0231,Sampaguita,12,Male,2.5,Complete,8367,6,Yes,Normal,2025
+C0232,Poblacion,10,Female,2.19,Complete,11179,6,Yes,Normal,2025
+C0233,Anilao,4,Male,2.92,Incomplete,2882,5,Yes,Normal,2025
+C0234,Poblacion,9,Male,3.01,Complete,6233,5,Yes,Normal,2023
+C0235,San Teodoro,19,Female,3.27,Incomplete,24786,6,Yes,Normal,2025
+C0236,Poblacion,37,Male,2.21,Complete,4049,8,Yes,Severe,2025
+C0237,Poblacion,9,Male,2.71,Complete,6197,6,Yes,Normal,2025
+C0238,San Teodoro,22,Female,3.65,Complete,10531,8,Yes,Moderate,2025
+C0239,Poblacion,17,Male,2.15,Complete,10468,5,Yes,Severe,2024
+C0240,San Teodoro,49,Female,2.66,Complete,8986,3,No,Normal,2024
+C0241,Sampaguita,44,Female,2.71,Complete,7197,3,No,Normal,2023
+C0242,Sampaguita,5,Male,2.31,Complete,7474,9,Yes,Normal,2025
+C0243,Poblacion,48,Male,3.31,Incomplete,9565,6,Yes,Normal,2023
+C0244,San Teodoro,3,Female,2.76,Complete,12977,9,Yes,Normal,2024
+C0245,Anilao,5,Female,2.2,Complete,6445,7,No,Severe,2023
+C0246,Others,31,Male,2.44,Incomplete,4075,6,Yes,Moderate,2023
+C0247,San Teodoro,32,Female,2.48,Incomplete,7281,5,No,Moderate,2024
+C0248,Sampaguita,21,Female,3.69,Complete,24503,6,Yes,Normal,2023
+C0249,San Teodoro,31,Male,2.68,Complete,10114,8,No,Normal,2024
+C0250,Sampaguita,25,Female,2.53,Complete,8859,7,Yes,Normal,2024
+C0251,Poblacion,59,Female,3.52,Complete,5078,4,No,Severe,2023
+C0252,Poblacion,22,Male,3.0,Complete,4316,5,Yes,Normal,2023
+C0253,Sampaguita,50,Male,3.97,Complete,9611,7,No,Normal,2023
+C0254,Anilao,48,Female,2.61,Complete,9579,7,Yes,Normal,2023
+C0255,Sampaguita,1,Female,1.98,Complete,9950,4,Yes,Moderate,2023
+C0256,Anilao,17,Female,3.55,Incomplete,5172,5,Yes,Normal,2024
+C0257,Others,54,Female,2.62,Complete,6734,6,Yes,Moderate,2025
+C0258,Poblacion,59,Male,2.86,Complete,6960,8,Yes,Normal,2023
+C0259,Others,13,Male,2.78,Complete,6011,5,Yes,Normal,2025
+C0260,Poblacion,12,Female,2.55,Incomplete,5956,4,No,Normal,2025
+C0261,Poblacion,12,Male,3.22,Complete,6156,7,Yes,Normal,2024
+C0262,San Teodoro,15,Male,2.5,Complete,3312,4,No,Normal,2025
+C0263,San Teodoro,50,Female,3.07,Complete,5779,5,No,Normal,2025
+C0264,Anilao,19,Female,2.73,Complete,3130,7,Yes,Normal,2025
+C0265,Anilao,23,Female,3.16,Complete,6212,7,No,Moderate,2024
+C0266,Anilao,9,Female,3.76,Incomplete,18428,4,Yes,Moderate,2025
+C0267,Sampaguita,10,Female,2.95,Complete,4145,8,No,Normal,2025
+C0268,Others,3,Male,2.7,Complete,14562,5,Yes,Normal,2025
+C0269,Anilao,29,Male,4.18,Complete,2656,7,No,Normal,2023
+C0270,San Teodoro,45,Female,3.77,Complete,10463,6,Yes,Normal,2023
+C0271,Others,16,Female,2.8,Complete,3473,4,Yes,Normal,2025
+C0272,Others,48,Female,3.32,Complete,5039,8,Yes,Normal,2024
+C0273,Poblacion,25,Female,3.08,Complete,9013,6,No,Normal,2025
+C0274,Others,1,Male,2.77,Complete,10478,4,Yes,Normal,2023
+C0275,Sampaguita,0,Male,2.46,Complete,6366,7,Yes,Normal,2023
+C0276,Poblacion,13,Female,2.94,Complete,19034,6,No,Normal,2023
+C0277,San Teodoro,17,Male,2.31,Complete,2583,5,Yes,Normal,2024
+C0278,Others,41,Female,3.62,Incomplete,8289,6,Yes,Normal,2023
+C0279,San Teodoro,21,Male,3.68,Complete,11794,6,No,Normal,2025
+C0280,Others,19,Male,2.49,Complete,7440,5,Yes,Normal,2024
+C0281,Anilao,21,Female,2.56,Complete,10577,6,Yes,Normal,2024
+C0282,Sampaguita,3,Male,2.28,Complete,8567,6,Yes,Normal,2025
+C0283,Others,59,Female,3.5,Complete,12038,7,Yes,Moderate,2025
+C0284,Anilao,34,Female,2.91,Incomplete,8334,3,Yes,Normal,2025
+C0285,Others,43,Male,2.34,Complete,14705,4,No,Normal,2025
+C0286,Sampaguita,59,Female,2.7,Complete,10977,5,Yes,Normal,2024
+C0287,Anilao,52,Female,3.35,Incomplete,7250,7,Yes,Moderate,2025
+C0288,Poblacion,10,Male,3.03,Incomplete,7919,9,No,Normal,2023
+C0289,San Teodoro,20,Male,3.42,Complete,8507,5,No,Normal,2025
+C0290,Sampaguita,41,Female,1.81,Incomplete,8085,4,Yes,Severe,2024
+C0291,Sampaguita,54,Male,3.03,Complete,29245,5,No,Normal,2024
+C0292,San Teodoro,38,Female,3.09,Incomplete,6158,6,Yes,Moderate,2025
+C0293,Sampaguita,26,Male,3.05,Complete,7519,7,Yes,Normal,2023
+C0294,Sampaguita,51,Male,3.01,Complete,12650,6,Yes,Normal,2025
+C0295,Sampaguita,48,Male,2.62,Complete,13098,5,Yes,Normal,2023
+C0296,San Teodoro,7,Female,2.77,Incomplete,13467,6,No,Normal,2023
+C0297,Others,25,Female,2.49,Complete,9527,5,Yes,Normal,2025
+C0298,Poblacion,35,Female,2.22,Incomplete,11979,5,No,Normal,2025
+C0299,Anilao,1,Male,3.63,Incomplete,24232,6,Yes,Normal,2023
+C0300,Poblacion,12,Female,2.48,Complete,15609,3,Yes,Moderate,2025
+C0301,San Teodoro,24,Female,2.59,Complete,7918,7,Yes,Normal,2024
+C0302,San Teodoro,36,Female,1.39,Incomplete,15150,5,No,Moderate,2024
+C0303,Others,11,Male,3.18,Incomplete,16354,6,No,Normal,2023
+C0304,San Teodoro,10,Female,2.74,Complete,22348,7,No,Normal,2025
+C0305,Anilao,36,Male,2.59,Complete,15588,6,Yes,Normal,2024
+C0306,Anilao,16,Female,2.73,Complete,5658,5,Yes,Normal,2023
+C0307,San Teodoro,9,Female,2.71,Complete,11261,6,Yes,Normal,2024
+C0308,Sampaguita,52,Male,2.49,Complete,8639,7,Yes,Moderate,2024
+C0309,San Teodoro,50,Female,2.51,Complete,8605,6,Yes,Normal,2024
+C0310,Others,49,Male,3.07,Complete,7625,7,Yes,Normal,2024
+C0311,Anilao,57,Male,3.32,Incomplete,9401,5,No,Normal,2023
+C0312,Poblacion,11,Female,3.38,Incomplete,11637,5,Yes,Normal,2024
+C0313,Others,31,Female,2.89,Complete,8252,6,No,Normal,2023
+C0314,Anilao,33,Male,3.45,Complete,10477,8,No,Moderate,2025
+C0315,Others,51,Female,3.4,Complete,4911,7,Yes,Normal,2025
+C0316,Poblacion,36,Female,3.5,Complete,6464,5,Yes,Normal,2023
+C0317,Sampaguita,42,Male,3.34,Complete,6207,5,Yes,Normal,2025
+C0318,San Teodoro,17,Male,2.17,Complete,11287,3,Yes,Normal,2023
+C0319,Sampaguita,35,Male,2.91,Complete,11534,7,No,Normal,2023
+C0320,San Teodoro,35,Male,3.07,Complete,6223,4,Yes,Normal,2023
+C0321,San Teodoro,30,Female,3.62,Incomplete,9478,5,Yes,Normal,2025
+C0322,Anilao,55,Female,2.65,Complete,9003,6,No,Normal,2023
+C0323,San Teodoro,36,Male,3.11,Complete,2674,5,Yes,Normal,2024
+C0324,Others,51,Male,2.97,Complete,5268,6,Yes,Normal,2025
+C0325,Sampaguita,28,Female,2.13,Complete,10769,5,No,Moderate,2025
+C0326,Poblacion,18,Female,2.62,Complete,14553,4,Yes,Normal,2025
+C0327,Sampaguita,23,Male,2.35,Incomplete,7357,5,Yes,Moderate,2023
+C0328,Poblacion,14,Female,3.87,Complete,9783,8,Yes,Normal,2023
+C0329,Anilao,21,Male,3.09,Incomplete,17477,7,Yes,Normal,2025
+C0330,Anilao,48,Male,3.46,Incomplete,11673,6,Yes,Normal,2024
+C0331,Others,18,Male,3.09,Complete,8410,6,No,Normal,2025
+C0332,Anilao,50,Male,3.16,Complete,16014,5,Yes,Normal,2025
+C0333,Sampaguita,37,Female,3.46,Complete,8790,7,Yes,Normal,2025
+C0334,Others,48,Female,2.64,Incomplete,17036,6,Yes,Normal,2024
+C0335,San Teodoro,54,Male,2.38,Complete,10886,5,Yes,Normal,2025
+C0336,Others,30,Male,2.47,Complete,7317,5,Yes,Normal,2025
+C0337,Others,42,Female,3.39,Complete,9202,3,Yes,Normal,2024
+C0338,Sampaguita,22,Male,2.91,Incomplete,10940,4,No,Normal,2025
+C0339,Sampaguita,56,Female,2.48,Complete,5875,4,Yes,Normal,2025
+C0340,Sampaguita,39,Male,2.25,Complete,6463,6,No,Moderate,2025
+C0341,Sampaguita,23,Male,2.59,Complete,10491,4,Yes,Normal,2025
+C0342,Others,19,Female,3.06,Incomplete,9321,4,Yes,Normal,2025
+C0343,Sampaguita,43,Female,2.87,Complete,2610,8,No,Normal,2023
+C0344,Sampaguita,18,Male,2.59,Complete,35000,3,No,Normal,2024
+C0345,Sampaguita,3,Male,2.38,Complete,9737,6,Yes,Normal,2025
+C0346,Sampaguita,56,Male,2.64,Complete,12041,5,No,Normal,2024
+C0347,San Teodoro,55,Female,3.6,Complete,17572,5,Yes,Normal,2025
+C0348,Anilao,59,Female,4.04,Complete,17926,5,No,Normal,2024
+C0349,Sampaguita,14,Male,2.99,Incomplete,10860,5,No,Normal,2025
+C0350,San Teodoro,10,Female,3.64,Incomplete,24583,6,No,Moderate,2025
+C0351,Poblacion,57,Male,2.94,Complete,5339,6,Yes,Normal,2025
+C0352,San Teodoro,51,Male,2.26,Complete,7133,6,Yes,Moderate,2025
+C0353,Poblacion,35,Female,2.72,Complete,4992,3,Yes,Normal,2023
+C0354,Anilao,24,Female,2.28,Complete,18107,5,Yes,Normal,2024
+C0355,Poblacion,0,Female,3.04,Complete,6129,7,Yes,Normal,2023
+C0356,Poblacion,28,Male,2.91,Complete,7589,4,Yes,Normal,2024
+C0357,Anilao,56,Female,1.86,Complete,7608,6,Yes,Normal,2023
+C0358,Anilao,52,Female,2.38,Complete,35000,8,Yes,Normal,2024
+C0359,Others,58,Male,3.71,Complete,4386,6,Yes,Moderate,2024
+C0360,Others,20,Female,2.58,Complete,18925,5,Yes,Normal,2025
+C0361,Anilao,30,Male,2.93,Complete,13484,3,Yes,Normal,2025
+C0362,Sampaguita,27,Female,2.67,Complete,6174,6,No,Severe,2025
+C0363,Sampaguita,20,Female,2.45,Complete,11182,5,No,Moderate,2024
+C0364,San Teodoro,38,Female,2.98,Incomplete,10111,3,No,Normal,2023
+C0365,Poblacion,57,Male,2.6,Complete,9372,5,Yes,Normal,2024
+C0366,San Teodoro,27,Female,2.52,Complete,4384,4,Yes,Normal,2025
+C0367,Poblacion,56,Female,2.78,Complete,12808,6,Yes,Normal,2024
+C0368,Sampaguita,41,Female,1.89,Complete,7817,6,Yes,Severe,2025
+C0369,Others,3,Female,1.98,Complete,5360,5,No,Normal,2023
+C0370,Others,47,Male,1.92,Incomplete,16076,7,Yes,Normal,2024
+C0371,Sampaguita,36,Male,3.38,Complete,12394,5,No,Normal,2025
+C0372,Others,31,Female,3.07,Complete,14046,4,Yes,Normal,2023
+C0373,Anilao,2,Male,2.83,Complete,11532,6,No,Normal,2024
+C0374,Anilao,39,Female,3.05,Complete,3774,5,Yes,Normal,2024
+C0375,Anilao,0,Female,3.19,Complete,6529,8,No,Moderate,2025
+C0376,Poblacion,19,Female,1.64,Complete,7798,5,Yes,Normal,2023
+C0377,Poblacion,0,Female,1.93,Complete,4847,5,No,Normal,2023
+C0378,Others,21,Female,2.9,Complete,3831,8,Yes,Normal,2024
+C0379,Anilao,27,Female,3.31,Complete,6043,6,Yes,Normal,2024
+C0380,Poblacion,5,Male,3.15,Complete,16912,7,Yes,Normal,2024
+C0381,Poblacion,37,Female,2.13,Complete,4431,8,Yes,Moderate,2023
+C0382,Others,20,Female,2.81,Incomplete,9581,6,No,Normal,2024
+C0383,Poblacion,9,Female,3.25,Complete,17670,7,Yes,Normal,2023
+C0384,San Teodoro,38,Male,2.8,Complete,8961,6,No,Normal,2023
+C0385,Sampaguita,42,Male,2.49,Complete,7192,7,Yes,Severe,2023
+C0386,Others,15,Female,2.54,Incomplete,4686,9,No,Severe,2023
+C0387,Sampaguita,19,Male,3.35,Complete,6042,7,Yes,Normal,2025
+C0388,Others,48,Male,2.16,Complete,8172,3,Yes,Moderate,2025
+C0389,San Teodoro,29,Male,2.52,Incomplete,2791,9,Yes,Moderate,2024
+C0390,San Teodoro,2,Female,3.29,Incomplete,9095,6,Yes,Normal,2024
+C0391,Others,47,Male,2.46,Complete,26066,4,No,Severe,2024
+C0392,San Teodoro,21,Male,1.46,Complete,4820,3,Yes,Normal,2025
+C0393,Sampaguita,17,Male,3.01,Complete,19319,5,No,Normal,2023
+C0394,Poblacion,10,Female,2.65,Complete,6339,5,No,Normal,2025
+C0395,Others,40,Female,2.08,Incomplete,15041,6,Yes,Moderate,2023
+C0396,Others,29,Female,2.17,Complete,17392,7,Yes,Severe,2024
+C0397,Others,28,Female,3.09,Complete,9035,5,No,Normal,2025
+C0398,Anilao,35,Male,3.23,Complete,5296,6,Yes,Normal,2023
+C0399,San Teodoro,43,Male,2.27,Incomplete,6946,6,No,Severe,2023
+C0400,Sampaguita,55,Female,3.06,Incomplete,5357,4,Yes,Moderate,2024
+C0401,Poblacion,53,Male,2.67,Complete,6769,7,Yes,Normal,2025
+C0402,Poblacion,52,Female,2.84,Incomplete,15966,4,Yes,Severe,2024
+C0403,Others,14,Female,3.22,Complete,4992,5,Yes,Normal,2023
+C0404,Sampaguita,20,Female,2.08,Complete,12286,7,Yes,Moderate,2024
+C0405,San Teodoro,14,Male,2.55,Complete,6321,4,Yes,Normal,2023
+C0406,Anilao,19,Female,4.33,Complete,4847,4,Yes,Normal,2023
+C0407,San Teodoro,11,Male,2.21,Incomplete,4699,7,Yes,Severe,2023
+C0408,Anilao,53,Male,2.93,Complete,16495,4,No,Normal,2023
+C0409,Poblacion,47,Male,2.29,Complete,14322,7,Yes,Moderate,2024
+C0410,Sampaguita,24,Male,3.25,Complete,7453,7,Yes,Normal,2023
+C0411,Anilao,38,Female,3.06,Complete,6532,5,Yes,Normal,2023
+C0412,Others,41,Female,2.47,Incomplete,2695,4,Yes,Severe,2024
+C0413,Others,47,Female,2.82,Incomplete,4035,8,No,Severe,2024
+C0414,Poblacion,9,Male,3.1,Complete,6498,8,No,Normal,2023
+C0415,Sampaguita,32,Female,3.45,Complete,9881,4,Yes,Normal,2023
+C0416,Poblacion,24,Female,3.07,Complete,4581,6,No,Moderate,2023
+C0417,Others,51,Male,3.5,Incomplete,6976,8,Yes,Normal,2023
+C0418,Sampaguita,9,Male,2.98,Complete,4940,8,Yes,Moderate,2024
+C0419,San Teodoro,1,Male,3.41,Complete,7344,5,Yes,Normal,2024
+C0420,Anilao,26,Male,3.07,Complete,12056,3,No,Normal,2023
+C0421,San Teodoro,48,Female,2.94,Incomplete,17208,6,No,Normal,2024
+C0422,Others,59,Male,3.12,Incomplete,5275,4,Yes,Normal,2025
+C0423,Anilao,13,Male,3.12,Complete,9811,5,Yes,Normal,2024
+C0424,Anilao,31,Male,2.91,Complete,9353,8,No,Normal,2024
+C0425,Others,10,Male,2.37,Incomplete,26040,5,Yes,Moderate,2024
+C0426,Sampaguita,44,Female,2.73,Incomplete,7516,5,No,Normal,2024
+C0427,San Teodoro,20,Female,3.43,Complete,12428,6,Yes,Normal,2023
+C0428,Others,4,Female,2.89,Complete,5944,5,Yes,Normal,2025
+C0429,Others,45,Male,2.47,Complete,4969,6,No,Moderate,2023
+C0430,Anilao,15,Female,2.65,Complete,7917,6,Yes,Normal,2025
+C0431,San Teodoro,22,Female,3.44,Complete,6798,6,Yes,Normal,2023
+C0432,San Teodoro,35,Male,2.17,Complete,7612,4,No,Normal,2024
+C0433,Sampaguita,32,Female,2.09,Complete,12231,6,Yes,Normal,2023
+C0434,San Teodoro,48,Female,2.5,Complete,12290,5,Yes,Normal,2023
+C0435,Anilao,28,Female,2.4,Complete,5849,7,Yes,Severe,2024
+C0436,Sampaguita,58,Female,3.3,Complete,5812,6,No,Normal,2025
+C0437,Others,45,Male,2.96,Complete,5314,5,No,Moderate,2025
+C0438,Anilao,38,Female,3.15,Complete,12123,7,No,Severe,2025
+C0439,Others,0,Male,2.67,Complete,9619,5,Yes,Normal,2023
+C0440,San Teodoro,46,Female,3.2,Complete,8932,5,Yes,Normal,2023
+C0441,San Teodoro,47,Female,2.77,Complete,5301,5,Yes,Normal,2023
+C0442,Poblacion,11,Female,2.37,Incomplete,9399,8,No,Severe,2023
+C0443,Poblacion,29,Male,2.44,Complete,6193,4,No,Normal,2024
+C0444,Anilao,42,Male,3.14,Complete,11018,6,No,Normal,2024
+C0445,Sampaguita,0,Female,3.1,Complete,5978,7,Yes,Moderate,2023
+C0446,San Teodoro,39,Female,2.54,Complete,8281,6,Yes,Normal,2023
+C0447,Poblacion,34,Female,3.31,Complete,8176,6,No,Normal,2023
+C0448,Anilao,27,Male,3.06,Incomplete,17303,4,Yes,Normal,2023
+C0449,Anilao,42,Male,2.69,Complete,13689,8,Yes,Normal,2025
+C0450,San Teodoro,9,Male,2.27,Complete,12214,7,No,Moderate,2024
+C0451,San Teodoro,11,Female,3.51,Complete,13377,4,Yes,Normal,2023
+C0452,Anilao,49,Female,3.01,Complete,32841,5,Yes,Normal,2025
+C0453,Poblacion,55,Female,3.25,Complete,8539,6,Yes,Normal,2023
+C0454,San Teodoro,35,Male,2.41,Complete,10383,6,Yes,Moderate,2024
+C0455,Anilao,16,Female,2.98,Complete,6948,6,Yes,Normal,2024
+C0456,Anilao,1,Male,3.27,Complete,10871,5,Yes,Normal,2023
+C0457,Sampaguita,46,Female,2.95,Incomplete,5654,5,Yes,Moderate,2023
+C0458,San Teodoro,19,Female,2.84,Incomplete,12805,3,No,Moderate,2024
+C0459,Anilao,27,Male,2.27,Complete,3537,8,Yes,Moderate,2025
+C0460,San Teodoro,20,Female,3.46,Complete,14024,5,No,Normal,2025
+C0461,Poblacion,3,Female,3.22,Complete,1674,5,Yes,Normal,2023
+C0462,Sampaguita,40,Male,2.53,Complete,11566,5,Yes,Normal,2023
+C0463,Anilao,26,Male,1.99,Incomplete,3626,6,Yes,Severe,2024
+C0464,Sampaguita,7,Male,3.36,Incomplete,2834,3,Yes,Normal,2025
+C0465,Sampaguita,19,Female,2.34,Complete,12508,3,Yes,Normal,2023
+C0466,Poblacion,47,Male,2.71,Incomplete,15668,3,Yes,Normal,2025
+C0467,San Teodoro,7,Male,2.77,Complete,13524,7,Yes,Normal,2024
+C0468,Anilao,2,Male,3.91,Complete,5601,7,Yes,Normal,2023
+C0469,San Teodoro,21,Female,3.06,Complete,19446,8,No,Normal,2024
+C0470,Poblacion,6,Female,3.66,Complete,8495,3,Yes,Normal,2023
+C0471,Anilao,15,Female,3.02,Complete,10097,5,Yes,Normal,2023
+C0472,Poblacion,42,Male,2.48,Incomplete,1898,6,Yes,Severe,2023
+C0473,Poblacion,23,Male,3.43,Complete,7648,7,Yes,Normal,2024
+C0474,Poblacion,26,Male,3.85,Complete,10578,3,Yes,Normal,2025
+C0475,Poblacion,23,Female,2.64,Complete,7109,5,No,Normal,2024
+C0476,San Teodoro,41,Female,2.63,Complete,13268,8,No,Normal,2024
+C0477,Others,15,Male,3.43,Complete,14623,3,No,Normal,2024
+C0478,San Teodoro,16,Male,3.79,Complete,22667,4,Yes,Normal,2025
+C0479,Poblacion,55,Female,2.69,Incomplete,5164,4,Yes,Severe,2023
+C0480,Anilao,4,Male,2.56,Complete,6260,3,Yes,Moderate,2023
+C0481,Others,57,Male,2.77,Complete,9995,4,Yes,Normal,2024
+C0482,Anilao,52,Female,2.71,Incomplete,15196,6,Yes,Normal,2023
+C0483,Anilao,38,Female,2.53,Complete,2999,6,No,Normal,2023
+C0484,Anilao,18,Female,3.09,Complete,10184,7,No,Normal,2023
+C0485,Poblacion,11,Male,2.79,Complete,8470,7,No,Moderate,2023
+C0486,San Teodoro,49,Female,2.63,Complete,16109,7,Yes,Normal,2025
+C0487,Others,17,Female,3.19,Complete,5059,8,Yes,Moderate,2024
+C0488,San Teodoro,42,Male,2.05,Complete,13458,4,Yes,Moderate,2023
+C0489,San Teodoro,16,Female,3.58,Complete,7437,5,Yes,Normal,2024
+C0490,Poblacion,15,Female,3.66,Complete,21240,6,Yes,Normal,2025
+C0491,Sampaguita,52,Male,3.15,Incomplete,9964,5,No,Normal,2023
+C0492,Others,48,Female,2.62,Complete,11386,8,Yes,Normal,2024
+C0493,San Teodoro,59,Female,2.41,Complete,11023,6,Yes,Moderate,2023
+C0494,Others,48,Female,2.45,Complete,5831,4,Yes,Moderate,2024
+C0495,Poblacion,33,Male,3.11,Complete,5838,6,Yes,Normal,2024
+C0496,San Teodoro,31,Male,2.65,Complete,5919,7,Yes,Moderate,2023
+C0497,San Teodoro,41,Female,3.23,Incomplete,2292,6,No,Normal,2025
+C0498,Poblacion,50,Female,2.81,Complete,2976,4,Yes,Normal,2025
+C0499,Anilao,54,Male,3.05,Complete,6908,4,Yes,Normal,2024
+C0500,Others,4,Female,3.49,Complete,20074,7,Yes,Moderate,2023
+C0501,Poblacion,32,Male,3.01,Incomplete,9181,5,Yes,Normal,2023
+C0502,Sampaguita,45,Female,2.36,Complete,5908,4,Yes,Normal,2023
+C0503,Sampaguita,58,Female,2.74,Complete,12668,4,No,Normal,2024
+C0504,Anilao,29,Male,1.84,Complete,11457,6,Yes,Normal,2023
+C0505,Poblacion,7,Male,2.97,Complete,4980,5,Yes,Normal,2025
+C0506,Poblacion,38,Female,1.75,Incomplete,6742,7,Yes,Severe,2025
+C0507,Anilao,27,Female,2.59,Incomplete,3483,4,Yes,Normal,2024
+C0508,Sampaguita,49,Male,2.46,Complete,4158,3,Yes,Normal,2025
+C0509,Anilao,34,Male,2.67,Complete,6942,6,No,Moderate,2024
+C0510,San Teodoro,19,Female,3.36,Complete,16220,9,Yes,Normal,2024
+C0511,Anilao,26,Male,2.74,Incomplete,11729,5,Yes,Normal,2023
+C0512,Others,55,Male,2.82,Complete,19129,5,Yes,Normal,2023
+C0513,Anilao,18,Female,2.09,Complete,6913,7,No,Moderate,2024
+C0514,San Teodoro,54,Male,2.89,Complete,13711,8,Yes,Moderate,2025
+C0515,Sampaguita,53,Male,3.21,Complete,4255,4,Yes,Normal,2024
+C0516,Sampaguita,30,Male,2.23,Complete,11045,3,Yes,Normal,2024
+C0517,Others,34,Male,2.53,Complete,4048,3,Yes,Normal,2024
+C0518,Sampaguita,42,Female,1.58,Complete,14476,4,Yes,Normal,2024
+C0519,Anilao,39,Female,3.31,Complete,4484,8,Yes,Moderate,2024
+C0520,Sampaguita,21,Female,2.95,Complete,14805,5,No,Normal,2025
+C0521,Anilao,19,Female,1.97,Complete,5049,3,Yes,Moderate,2023
+C0522,San Teodoro,3,Female,3.16,Complete,8592,5,Yes,Normal,2024
+C0523,Anilao,58,Male,2.53,Complete,7033,5,Yes,Normal,2025
+C0524,San Teodoro,48,Male,2.33,Incomplete,4183,3,Yes,Severe,2023
+C0525,Others,18,Female,3.75,Complete,15534,8,No,Normal,2025
+C0526,Poblacion,13,Female,2.87,Complete,13153,6,Yes,Normal,2024
+C0527,Sampaguita,22,Male,2.4,Complete,7947,5,Yes,Normal,2024
+C0528,Sampaguita,45,Female,1.91,Incomplete,8254,4,No,Severe,2025
+C0529,Poblacion,49,Male,3.15,Complete,8548,9,Yes,Normal,2025
+C0530,San Teodoro,21,Male,2.67,Incomplete,12919,5,Yes,Normal,2024
+C0531,Sampaguita,9,Male,2.14,Complete,9654,9,Yes,Normal,2024
+C0532,Others,8,Female,2.8,Incomplete,8682,5,Yes,Normal,2025
+C0533,San Teodoro,39,Female,2.36,Complete,7792,3,Yes,Normal,2025
+C0534,Poblacion,50,Male,3.05,Complete,17590,6,No,Normal,2024
+C0535,Others,38,Male,3.28,Complete,16291,5,Yes,Normal,2023
+C0536,Poblacion,12,Male,2.77,Complete,8374,7,No,Normal,2025
+C0537,Poblacion,40,Male,3.07,Complete,14663,6,Yes,Normal,2024
+C0538,Sampaguita,50,Female,3.12,Complete,3860,7,No,Normal,2025
+C0539,San Teodoro,52,Male,3.52,Incomplete,4732,7,Yes,Moderate,2023
+C0540,Anilao,7,Male,3.03,Complete,10836,6,Yes,Normal,2025
+C0541,Others,17,Female,2.28,Complete,5367,3,No,Severe,2024
+C0542,Sampaguita,34,Male,3.43,Incomplete,4568,5,Yes,Normal,2023
+C0543,Poblacion,21,Female,2.65,Incomplete,8412,8,Yes,Normal,2025
+C0544,Anilao,55,Female,2.73,Complete,8156,7,Yes,Normal,2024
+C0545,San Teodoro,46,Male,2.97,Complete,11549,5,Yes,Normal,2025
+C0546,Others,13,Male,3.05,Complete,12773,6,No,Normal,2023
+C0547,Anilao,13,Female,2.61,Complete,6587,6,Yes,Normal,2023
+C0548,Anilao,2,Female,2.75,Complete,11987,5,No,Normal,2025
+C0549,Anilao,54,Female,2.91,Complete,5628,9,Yes,Normal,2025
+C0550,Sampaguita,20,Female,2.33,Complete,6121,4,Yes,Normal,2025
+C0551,Anilao,21,Female,2.03,Complete,2579,7,Yes,Moderate,2025
+C0552,Sampaguita,36,Male,2.83,Complete,26896,6,Yes,Normal,2023
+C0553,Anilao,28,Female,2.89,Complete,10796,7,No,Moderate,2023
+C0554,San Teodoro,9,Male,2.56,Complete,4165,8,Yes,Moderate,2024
+C0555,Poblacion,59,Female,2.51,Complete,15083,9,Yes,Normal,2025
+C0556,Anilao,23,Male,2.72,Complete,6130,9,Yes,Normal,2023
+C0557,Others,12,Male,2.77,Complete,8760,5,No,Normal,2023
+C0558,Sampaguita,41,Female,2.65,Incomplete,6784,6,Yes,Severe,2023
+C0559,Sampaguita,30,Female,2.74,Complete,4390,4,No,Normal,2024
+C0560,San Teodoro,6,Male,2.77,Complete,11028,6,Yes,Normal,2024
+C0561,San Teodoro,46,Male,2.4,Complete,8088,5,Yes,Normal,2023
+C0562,Poblacion,47,Female,1.74,Complete,4260,8,No,Severe,2024
+C0563,San Teodoro,44,Male,2.5,Complete,6736,8,Yes,Normal,2023
+C0564,San Teodoro,35,Male,2.87,Incomplete,8859,9,Yes,Moderate,2024
+C0565,San Teodoro,2,Male,1.55,Complete,13564,5,No,Severe,2023
+C0566,Anilao,49,Female,2.27,Complete,8586,7,Yes,Severe,2024
+C0567,Anilao,58,Male,1.82,Complete,9343,7,No,Severe,2024
+C0568,Others,50,Male,2.57,Complete,11337,7,No,Moderate,2023
+C0569,Others,0,Female,3.03,Complete,5902,4,Yes,Normal,2023
+C0570,San Teodoro,3,Male,3.01,Complete,11989,7,Yes,Normal,2024
+C0571,San Teodoro,30,Male,3.1,Complete,5475,4,No,Normal,2025
+C0572,Poblacion,47,Female,3.55,Complete,20550,7,Yes,Normal,2023
+C0573,San Teodoro,15,Female,2.78,Incomplete,7114,6,Yes,Normal,2025
+C0574,San Teodoro,23,Female,3.19,Complete,9373,7,No,Normal,2025
+C0575,Others,44,Male,3.31,Complete,10968,5,No,Normal,2023
+C0576,Others,30,Female,2.18,Complete,3657,7,No,Severe,2023
+C0577,Sampaguita,3,Female,3.32,Complete,5564,7,Yes,Moderate,2025
+C0578,Others,35,Female,3.22,Complete,15764,9,Yes,Normal,2024
+C0579,Sampaguita,9,Male,2.81,Complete,16091,8,Yes,Normal,2023
+C0580,Others,44,Male,3.28,Complete,3541,4,Yes,Normal,2024
+C0581,Others,0,Female,3.17,Complete,4828,3,No,Normal,2025
+C0582,San Teodoro,34,Male,2.89,Complete,14121,4,No,Normal,2023
+C0583,Others,0,Male,3.0,Complete,16480,8,Yes,Normal,2023
+C0584,Sampaguita,23,Female,3.25,Incomplete,4601,4,Yes,Normal,2025
+C0585,Poblacion,27,Male,3.16,Complete,6573,6,No,Normal,2025
+C0586,Anilao,19,Female,2.19,Complete,6273,3,No,Severe,2023
+C0587,Anilao,37,Female,3.26,Complete,11125,6,Yes,Normal,2024
+C0588,San Teodoro,51,Female,3.33,Complete,2651,3,Yes,Normal,2024
+C0589,Poblacion,40,Male,3.24,Complete,6673,5,No,Normal,2025
+C0590,Poblacion,7,Male,2.8,Complete,2778,4,Yes,Moderate,2024
+C0591,San Teodoro,21,Male,3.06,Complete,5987,6,No,Normal,2023
+C0592,San Teodoro,20,Male,2.51,Incomplete,12307,4,Yes,Normal,2023
+C0593,Poblacion,42,Male,2.8,Complete,5769,6,Yes,Normal,2023
+C0594,Others,18,Female,2.91,Incomplete,10599,3,Yes,Normal,2024
+C0595,Others,45,Female,3.25,Complete,29237,6,Yes,Normal,2024
+C0596,Sampaguita,6,Female,2.36,Complete,3575,4,No,Moderate,2025
+C0597,Poblacion,46,Female,2.44,Incomplete,10661,5,Yes,Moderate,2025
+C0598,Others,7,Male,2.67,Complete,20430,5,Yes,Normal,2025
+C0599,Anilao,11,Male,3.2,Complete,7624,3,Yes,Normal,2023
+C0600,San Teodoro,59,Female,2.97,Complete,5010,6,No,Normal,2025
+C0601,San Teodoro,38,Male,3.43,Complete,4399,6,Yes,Normal,2023
+C0602,Sampaguita,16,Male,3.2,Complete,9121,7,Yes,Normal,2025
+C0603,Poblacion,0,Female,2.55,Complete,9520,5,Yes,Normal,2024
+C0604,San Teodoro,6,Female,2.17,Incomplete,8267,5,No,Normal,2024
+C0605,Poblacion,50,Female,2.16,Incomplete,8740,5,Yes,Normal,2025
+C0606,Sampaguita,41,Male,2.49,Complete,6920,5,Yes,Moderate,2025
+C0607,Sampaguita,52,Female,3.46,Complete,21686,5,No,Normal,2023
+C0608,Sampaguita,41,Male,2.86,Incomplete,3238,8,Yes,Moderate,2023
+C0609,Sampaguita,50,Female,3.16,Complete,24671,7,Yes,Normal,2025
+C0610,Sampaguita,33,Male,2.2,Incomplete,18004,6,Yes,Moderate,2025
+C0611,Anilao,3,Male,2.48,Incomplete,9074,4,Yes,Moderate,2023
+C0612,San Teodoro,4,Male,2.42,Complete,13991,6,Yes,Normal,2023
+C0613,Others,16,Male,2.45,Complete,18836,3,Yes,Normal,2025
+C0614,Others,59,Male,2.83,Complete,6429,3,Yes,Normal,2025
+C0615,San Teodoro,0,Female,2.74,Complete,3621,6,No,Normal,2023
+C0616,San Teodoro,4,Female,2.42,Complete,5317,8,Yes,Moderate,2023
+C0617,Anilao,7,Female,2.48,Complete,8261,7,No,Severe,2024
+C0618,Poblacion,16,Male,2.79,Complete,22851,5,No,Normal,2024
+C0619,Sampaguita,51,Female,2.2,Incomplete,5431,7,Yes,Severe,2025
+C0620,Others,26,Female,3.52,Complete,6078,7,Yes,Normal,2024
+C0621,Anilao,57,Female,2.62,Complete,3697,5,No,Moderate,2025
+C0622,Sampaguita,16,Female,2.56,Complete,7970,6,No,Normal,2023
+C0623,Poblacion,3,Male,3.0,Incomplete,13124,8,Yes,Normal,2024
+C0624,Anilao,39,Male,3.34,Incomplete,6737,4,Yes,Normal,2025
+C0625,Others,10,Female,2.95,Complete,3325,6,No,Normal,2025
+C0626,Sampaguita,29,Male,2.93,Complete,7800,5,No,Normal,2025
+C0627,Anilao,29,Male,3.2,Complete,10052,4,Yes,Normal,2024
+C0628,San Teodoro,42,Female,2.61,Complete,13262,5,Yes,Normal,2023
+C0629,San Teodoro,40,Female,2.53,Complete,2131,5,Yes,Normal,2023
+C0630,San Teodoro,47,Female,2.63,Complete,4957,6,No,Normal,2023
+C0631,Anilao,40,Female,2.53,Incomplete,11749,5,No,Moderate,2024
+C0632,San Teodoro,36,Female,2.3,Incomplete,10149,3,Yes,Moderate,2024
+C0633,Others,56,Female,3.64,Complete,19025,6,No,Normal,2024
+C0634,Poblacion,37,Male,3.37,Complete,7488,7,No,Normal,2023
+C0635,Anilao,43,Male,2.86,Complete,8701,5,Yes,Normal,2023
+C0636,Others,17,Male,3.42,Complete,9283,6,No,Normal,2023
+C0637,San Teodoro,9,Male,2.11,Incomplete,9880,6,Yes,Normal,2024
+C0638,Sampaguita,4,Male,2.63,Complete,13998,5,Yes,Normal,2025
+C0639,Others,40,Female,3.55,Complete,8202,4,Yes,Normal,2024
+C0640,San Teodoro,54,Male,3.22,Complete,7366,4,No,Normal,2024
+C0641,Anilao,39,Female,2.73,Complete,14357,5,Yes,Normal,2023
+C0642,San Teodoro,31,Female,2.16,Complete,14710,6,Yes,Normal,2024
+C0643,Poblacion,0,Female,3.48,Complete,14502,5,No,Normal,2023
+C0644,Others,8,Female,2.3,Complete,11418,3,Yes,Normal,2024
+C0645,Sampaguita,48,Female,2.48,Complete,6450,5,Yes,Normal,2025
+C0646,Anilao,12,Female,2.83,Complete,14101,9,Yes,Normal,2025
+C0647,Others,23,Female,2.84,Complete,25259,6,Yes,Normal,2024
+C0648,Anilao,16,Female,2.94,Complete,31438,4,Yes,Normal,2024
+C0649,Sampaguita,33,Male,3.02,Incomplete,8423,6,Yes,Normal,2024
+C0650,Others,49,Male,3.04,Complete,7658,6,Yes,Normal,2024
+C0651,Poblacion,2,Female,4.07,Incomplete,6862,6,Yes,Normal,2025
+C0652,Sampaguita,42,Male,3.07,Incomplete,11731,7,No,Normal,2023
+C0653,Poblacion,18,Male,2.86,Complete,11354,6,Yes,Normal,2023
+C0654,Sampaguita,46,Male,1.87,Incomplete,14134,7,Yes,Severe,2024
+C0655,Others,3,Female,3.33,Complete,10727,5,No,Normal,2025
+C0656,Poblacion,48,Male,2.6,Complete,8611,6,Yes,Normal,2024
+C0657,Sampaguita,31,Female,3.26,Incomplete,17167,6,Yes,Normal,2023
+C0658,Anilao,53,Male,2.91,Complete,7007,6,No,Normal,2025
+C0659,San Teodoro,17,Male,3.31,Complete,6012,4,Yes,Normal,2025
+C0660,San Teodoro,35,Male,3.43,Complete,9624,6,No,Normal,2025
+C0661,Sampaguita,36,Male,3.74,Complete,11657,5,Yes,Normal,2023
+C0662,San Teodoro,29,Female,2.78,Complete,13295,6,No,Normal,2024
+C0663,Sampaguita,28,Female,2.3,Incomplete,20346,3,No,Severe,2024
+C0664,Poblacion,19,Male,2.87,Incomplete,11188,7,No,Normal,2024
+C0665,Sampaguita,34,Female,1.93,Incomplete,5188,5,Yes,Severe,2024
+C0666,Poblacion,44,Male,2.7,Complete,8893,3,Yes,Normal,2024
+C0667,San Teodoro,1,Male,2.85,Complete,23340,6,Yes,Normal,2023
+C0668,Sampaguita,5,Male,1.66,Complete,5125,5,Yes,Moderate,2024
+C0669,San Teodoro,1,Female,3.36,Complete,6769,6,No,Normal,2023
+C0670,Anilao,13,Female,2.36,Complete,14170,7,No,Moderate,2023
+C0671,San Teodoro,49,Female,2.65,Complete,1500,7,Yes,Normal,2023
+C0672,Poblacion,6,Male,2.96,Incomplete,10583,5,Yes,Normal,2023
+C0673,Others,54,Female,2.82,Complete,13504,6,Yes,Normal,2025
+C0674,Sampaguita,35,Male,3.05,Complete,14771,8,Yes,Normal,2024
+C0675,Poblacion,49,Female,2.83,Complete,10608,9,Yes,Normal,2025
+C0676,Sampaguita,36,Male,2.98,Complete,11314,7,No,Normal,2025
+C0677,Sampaguita,48,Male,2.35,Incomplete,6604,4,Yes,Severe,2024
+C0678,Anilao,59,Male,3.24,Complete,8303,7,No,Normal,2024
+C0679,Anilao,28,Female,2.48,Incomplete,8858,8,Yes,Moderate,2025
+C0680,Anilao,18,Female,2.25,Complete,14850,5,Yes,Normal,2023
+C0681,Sampaguita,51,Male,2.73,Complete,11447,7,Yes,Normal,2024
+C0682,Anilao,12,Male,2.29,Complete,7713,6,No,Severe,2023
+C0683,Poblacion,31,Female,1.34,Complete,13715,8,Yes,Severe,2024
+C0684,San Teodoro,17,Male,3.65,Incomplete,6665,9,Yes,Normal,2023
+C0685,Poblacion,31,Female,2.43,Complete,3575,7,Yes,Normal,2024
+C0686,San Teodoro,43,Male,2.79,Complete,7663,7,Yes,Normal,2023
+C0687,Sampaguita,43,Female,3.86,Complete,16734,7,Yes,Normal,2025
+C0688,San Teodoro,22,Female,2.29,Complete,12049,6,Yes,Moderate,2023
+C0689,Others,48,Female,2.75,Complete,7379,3,Yes,Normal,2025
+C0690,San Teodoro,1,Female,3.04,Incomplete,15702,5,No,Normal,2023
+C0691,Sampaguita,52,Female,3.35,Complete,12815,4,Yes,Normal,2024
+C0692,San Teodoro,10,Female,2.23,Incomplete,9703,6,Yes,Moderate,2024
+C0693,Sampaguita,4,Female,2.18,Complete,10929,3,No,Severe,2025
+C0694,Poblacion,10,Female,3.35,Incomplete,8406,4,Yes,Normal,2023
+C0695,San Teodoro,27,Female,2.92,Complete,10601,7,Yes,Normal,2023
+C0696,San Teodoro,52,Male,2.24,Complete,4282,4,Yes,Moderate,2025
+C0697,Poblacion,2,Female,2.1,Incomplete,7145,6,Yes,Severe,2025
+C0698,San Teodoro,59,Male,3.29,Complete,5938,5,Yes,Normal,2025
+C0699,Poblacion,54,Male,3.49,Complete,11331,8,Yes,Moderate,2024
+C0700,San Teodoro,29,Female,2.77,Complete,8155,7,Yes,Normal,2025
+C0701,Poblacion,30,Male,2.75,Complete,4205,3,No,Moderate,2025
+C0702,Sampaguita,27,Male,2.6,Complete,11198,5,No,Normal,2023
+C0703,Sampaguita,49,Male,1.58,Incomplete,8461,6,Yes,Normal,2024
+C0704,Poblacion,40,Female,3.48,Complete,9260,6,Yes,Normal,2024
+C0705,Anilao,41,Male,2.86,Complete,5790,5,No,Normal,2025
+C0706,Sampaguita,49,Female,3.46,Complete,6164,5,Yes,Normal,2024
+C0707,Anilao,22,Female,2.54,Complete,27297,4,Yes,Normal,2025
+C0708,Sampaguita,39,Male,2.69,Complete,3895,7,No,Moderate,2023
+C0709,San Teodoro,33,Male,2.81,Complete,9327,6,No,Normal,2023
+C0710,San Teodoro,27,Female,2.82,Complete,5253,6,Yes,Normal,2024
+C0711,Poblacion,34,Male,2.67,Incomplete,22305,4,Yes,Normal,2025
+C0712,Poblacion,55,Male,3.5,Complete,21017,5,No,Normal,2025
+C0713,Anilao,7,Female,3.48,Complete,31516,6,Yes,Normal,2024
+C0714,Others,23,Male,3.38,Complete,21669,6,Yes,Normal,2024
+C0715,San Teodoro,41,Male,2.6,Complete,3904,6,Yes,Moderate,2023
+C0716,Poblacion,19,Female,2.8,Complete,5363,8,Yes,Normal,2025
+C0717,Poblacion,50,Male,2.37,Complete,9024,5,No,Severe,2023
+C0718,San Teodoro,0,Male,4.12,Complete,7021,7,Yes,Normal,2024
+C0719,Poblacion,15,Female,2.63,Complete,3686,6,No,Normal,2024
+C0720,Poblacion,19,Female,2.97,Complete,7342,6,Yes,Normal,2025
+C0721,Sampaguita,7,Male,2.43,Complete,7963,9,Yes,Normal,2025
+C0722,San Teodoro,9,Male,3.15,Complete,6307,7,Yes,Moderate,2024
+C0723,Sampaguita,43,Female,3.3,Complete,14219,4,No,Normal,2025
+C0724,Sampaguita,41,Female,2.41,Complete,9742,8,Yes,Normal,2025
+C0725,San Teodoro,55,Female,3.16,Complete,9734,5,No,Normal,2024
+C0726,Sampaguita,7,Male,2.47,Complete,5111,3,Yes,Normal,2025
+C0727,Poblacion,32,Male,2.61,Complete,11761,7,Yes,Normal,2023
+C0728,Others,10,Female,2.81,Complete,4025,6,Yes,Normal,2023
+C0729,San Teodoro,27,Male,2.52,Complete,6273,3,Yes,Normal,2024
+C0730,San Teodoro,45,Female,3.34,Complete,4909,7,No,Normal,2024
+C0731,Anilao,20,Female,2.7,Complete,6508,5,No,Normal,2025
+C0732,Sampaguita,56,Female,2.9,Complete,5931,3,Yes,Normal,2024
+C0733,Anilao,50,Male,3.12,Incomplete,8770,4,Yes,Normal,2024
+C0734,Poblacion,20,Female,2.46,Complete,7032,6,Yes,Moderate,2025
+C0735,Anilao,54,Male,2.7,Incomplete,7381,4,No,Severe,2023
+C0736,Anilao,29,Female,2.75,Complete,6710,4,Yes,Normal,2024
+C0737,Poblacion,19,Female,1.97,Incomplete,14155,4,Yes,Severe,2023
+C0738,Anilao,43,Female,3.69,Incomplete,10537,5,No,Normal,2023
+C0739,San Teodoro,14,Male,3.2,Complete,14127,3,No,Normal,2023
+C0740,Sampaguita,13,Female,3.07,Complete,6487,5,No,Normal,2024
+C0741,Anilao,40,Female,3.2,Complete,10273,6,Yes,Normal,2025
+C0742,Anilao,23,Female,2.25,Complete,4666,5,No,Moderate,2023
+C0743,Others,59,Male,2.75,Complete,26808,6,Yes,Normal,2024
+C0744,Sampaguita,41,Female,3.46,Complete,9644,7,No,Normal,2023
+C0745,San Teodoro,8,Male,2.61,Complete,8774,3,No,Normal,2024
+C0746,Poblacion,54,Male,2.96,Incomplete,11067,9,Yes,Moderate,2024
+C0747,San Teodoro,16,Female,3.04,Complete,4527,5,No,Normal,2024
+C0748,Sampaguita,47,Male,2.09,Incomplete,12320,4,No,Moderate,2023
+C0749,Sampaguita,56,Male,2.57,Complete,5302,4,Yes,Normal,2025
+C0750,Anilao,58,Male,3.13,Incomplete,15411,7,Yes,Normal,2023
+C0751,Anilao,31,Male,2.91,Incomplete,17742,7,Yes,Normal,2023
+C0752,Sampaguita,24,Male,3.88,Complete,18074,4,No,Normal,2023
+C0753,Others,15,Male,3.07,Complete,4516,6,No,Normal,2023
+C0754,Poblacion,10,Female,1.79,Complete,24016,5,Yes,Normal,2025
+C0755,San Teodoro,40,Female,3.63,Complete,4292,9,Yes,Moderate,2023
+C0756,Anilao,59,Male,2.17,Complete,7106,4,Yes,Normal,2023
+C0757,Poblacion,31,Female,3.05,Complete,5660,4,No,Normal,2025
+C0758,Others,2,Female,3.0,Complete,2797,5,Yes,Normal,2023
+C0759,San Teodoro,37,Female,2.99,Complete,5031,4,No,Normal,2024
+C0760,Anilao,20,Female,2.96,Complete,10542,5,No,Normal,2025
+C0761,Poblacion,7,Female,2.44,Complete,9357,4,Yes,Normal,2024
+C0762,Others,1,Male,3.18,Complete,7728,7,No,Normal,2025
+C0763,Anilao,51,Male,2.97,Complete,6626,5,No,Normal,2024
+C0764,Anilao,28,Female,2.63,Complete,5308,3,No,Normal,2024
+C0765,Sampaguita,34,Female,3.19,Complete,19551,5,Yes,Normal,2023
+C0766,Anilao,38,Female,4.01,Incomplete,7944,7,No,Severe,2024
+C0767,Others,25,Female,2.29,Complete,5005,8,Yes,Moderate,2024
+C0768,Poblacion,51,Male,2.56,Complete,7604,5,Yes,Normal,2024
+C0769,San Teodoro,33,Female,2.79,Complete,21957,6,Yes,Normal,2024
+C0770,Others,31,Female,2.38,Complete,6056,6,Yes,Moderate,2023
+C0771,Others,19,Male,2.83,Complete,3577,7,Yes,Normal,2025
+C0772,Others,38,Female,2.39,Incomplete,23704,9,Yes,Severe,2024
+C0773,Others,38,Male,2.87,Incomplete,6589,6,Yes,Moderate,2023
+C0774,San Teodoro,23,Male,3.32,Incomplete,10212,7,No,Moderate,2024
+C0775,San Teodoro,52,Male,2.97,Complete,16047,7,Yes,Normal,2025
+C0776,Anilao,38,Female,2.7,Complete,6133,6,Yes,Normal,2023
+C0777,Anilao,0,Male,3.06,Incomplete,12509,4,Yes,Normal,2025
+C0778,Sampaguita,38,Male,2.96,Complete,35000,3,Yes,Normal,2023
+C0779,San Teodoro,19,Female,3.2,Complete,14647,6,Yes,Normal,2023
+C0780,Others,50,Male,2.78,Complete,7119,7,No,Normal,2023
+C0781,Anilao,12,Male,2.18,Complete,16876,6,Yes,Normal,2023
+C0782,Others,5,Female,3.2,Complete,25680,6,Yes,Normal,2025
+C0783,Poblacion,42,Female,2.68,Incomplete,4132,6,Yes,Normal,2025
+C0784,San Teodoro,23,Male,2.72,Incomplete,9757,4,Yes,Normal,2025
+C0785,Sampaguita,12,Female,3.28,Complete,14956,6,Yes,Normal,2023
+C0786,Anilao,5,Female,3.02,Incomplete,6867,7,Yes,Normal,2025
+C0787,Sampaguita,48,Female,2.64,Complete,7463,6,No,Normal,2025
+C0788,Poblacion,19,Male,4.0,Incomplete,9386,5,Yes,Normal,2025
+C0789,Poblacion,36,Male,3.68,Complete,14132,7,No,Normal,2025
+C0790,Others,8,Male,2.63,Complete,7236,5,Yes,Normal,2024
+C0791,Anilao,57,Male,2.01,Incomplete,5199,3,Yes,Severe,2024
+C0792,Sampaguita,19,Female,3.37,Complete,2072,8,No,Moderate,2023
+C0793,Others,57,Female,3.06,Complete,8312,8,No,Normal,2023
+C0794,Poblacion,37,Male,2.85,Incomplete,15980,4,No,Normal,2025
+C0795,Poblacion,40,Male,3.01,Complete,5576,4,Yes,Normal,2025
+C0796,Others,42,Male,2.8,Complete,20724,5,Yes,Normal,2024
+C0797,Sampaguita,25,Male,3.16,Complete,4467,4,No,Normal,2024
+C0798,San Teodoro,29,Female,2.91,Complete,5166,6,Yes,Normal,2025
+C0799,Sampaguita,31,Female,3.32,Complete,9754,5,No,Normal,2024
+C0800,Anilao,14,Female,3.39,Complete,7238,9,Yes,Normal,2023
+C0801,Others,28,Male,2.84,Complete,16999,6,No,Normal,2024
+C0802,Poblacion,19,Male,3.09,Complete,5778,5,Yes,Normal,2024
+C0803,Anilao,54,Female,3.14,Complete,4750,6,Yes,Normal,2023
+C0804,Others,3,Male,2.86,Complete,3681,8,Yes,Normal,2025
+C0805,Anilao,46,Female,3.16,Incomplete,15319,6,Yes,Normal,2024
+C0806,San Teodoro,34,Male,2.81,Complete,22551,5,Yes,Normal,2025
+C0807,Others,45,Female,3.32,Complete,6571,6,Yes,Normal,2024
+C0808,Poblacion,16,Female,2.59,Complete,13275,6,Yes,Normal,2024
+C0809,Anilao,59,Female,2.76,Complete,9517,7,Yes,Normal,2023
+C0810,Others,40,Male,2.06,Complete,20861,8,Yes,Normal,2025
+C0811,Poblacion,45,Female,2.16,Complete,11204,7,No,Normal,2024
+C0812,Anilao,11,Male,3.03,Incomplete,9398,9,Yes,Normal,2025
+C0813,San Teodoro,11,Female,2.81,Complete,2628,4,Yes,Normal,2024
+C0814,Others,15,Male,2.86,Complete,11935,5,Yes,Normal,2025
+C0815,Others,22,Female,3.58,Complete,2896,6,No,Normal,2024
+C0816,Anilao,0,Female,2.87,Complete,5539,6,No,Normal,2023
+C0817,Anilao,57,Male,3.96,Complete,9090,8,Yes,Normal,2023
+C0818,Anilao,43,Male,2.0,Incomplete,14432,9,No,Severe,2025
+C0819,Poblacion,25,Male,2.93,Incomplete,7683,5,Yes,Normal,2024
+C0820,San Teodoro,44,Male,3.44,Complete,19430,5,No,Normal,2023
+C0821,Sampaguita,24,Female,3.06,Complete,10516,9,Yes,Normal,2024
+C0822,Others,43,Male,3.17,Complete,8829,6,No,Normal,2023
+C0823,Poblacion,15,Female,2.57,Incomplete,9948,6,No,Normal,2023
+C0824,Poblacion,43,Male,2.04,Complete,14931,9,Yes,Normal,2025
+C0825,Sampaguita,28,Male,2.8,Incomplete,12202,7,No,Severe,2023
+C0826,Anilao,15,Male,3.27,Complete,11515,6,No,Normal,2023
+C0827,Poblacion,56,Male,3.05,Incomplete,7832,4,No,Normal,2025
+C0828,Poblacion,10,Female,2.35,Complete,4114,8,No,Moderate,2025
+C0829,Others,56,Female,3.2,Complete,6137,3,Yes,Normal,2023
+C0830,Anilao,50,Male,2.81,Complete,9937,7,Yes,Normal,2023
+C0831,Others,29,Female,2.79,Incomplete,5472,6,No,Severe,2024
+C0832,Anilao,47,Male,3.09,Complete,6571,8,No,Normal,2023
+C0833,Others,18,Male,2.39,Complete,7771,5,Yes,Severe,2024
+C0834,Sampaguita,33,Male,3.38,Complete,22623,4,Yes,Normal,2023
+C0835,Others,53,Female,3.81,Complete,9248,6,No,Normal,2024
+C0836,Poblacion,52,Female,2.28,Complete,16485,6,No,Moderate,2024
+C0837,Sampaguita,23,Female,2.92,Incomplete,9648,5,Yes,Normal,2025
+C0838,Sampaguita,59,Male,2.27,Complete,10283,5,No,Moderate,2023
+C0839,Sampaguita,3,Female,3.0,Complete,4746,5,Yes,Normal,2024
+C0840,Anilao,37,Male,3.16,Complete,20694,5,No,Normal,2024
+C0841,San Teodoro,26,Male,3.69,Incomplete,4100,8,Yes,Normal,2025
+C0842,San Teodoro,1,Male,2.43,Incomplete,7437,6,No,Severe,2023
+C0843,Sampaguita,10,Female,2.62,Complete,4111,6,Yes,Normal,2024
+C0844,Others,37,Male,3.19,Complete,8072,6,Yes,Normal,2023
+C0845,Others,36,Female,2.81,Incomplete,9173,8,No,Moderate,2023
+C0846,Others,3,Male,3.08,Complete,9536,4,Yes,Normal,2023
+C0847,Anilao,23,Male,3.7,Complete,26502,3,Yes,Normal,2023
+C0848,Poblacion,5,Female,3.21,Complete,16319,5,Yes,Normal,2024
+C0849,Sampaguita,45,Female,2.26,Complete,12209,6,Yes,Moderate,2024
+C0850,Others,45,Female,3.69,Complete,5230,5,Yes,Normal,2024
+C0851,Others,40,Female,2.22,Complete,3171,6,Yes,Moderate,2025
+C0852,Sampaguita,39,Female,3.24,Complete,6943,5,No,Normal,2023
+C0853,Poblacion,36,Male,2.93,Complete,16770,6,Yes,Normal,2023
+C0854,Others,55,Female,3.09,Complete,8485,6,No,Normal,2024
+C0855,Anilao,21,Female,2.92,Complete,9216,5,No,Normal,2023
+C0856,Poblacion,28,Male,3.08,Complete,6824,4,No,Normal,2024
+C0857,Sampaguita,46,Male,1.91,Incomplete,7109,4,No,Normal,2024
+C0858,Sampaguita,14,Male,3.02,Complete,5143,7,No,Normal,2024
+C0859,Others,8,Male,2.42,Complete,11317,8,Yes,Normal,2025
+C0860,Poblacion,18,Male,2.46,Complete,26195,6,No,Normal,2023
+C0861,Others,41,Female,2.87,Complete,9183,7,Yes,Normal,2023
+C0862,Anilao,42,Male,2.9,Incomplete,7070,5,Yes,Normal,2025
+C0863,San Teodoro,56,Female,2.68,Complete,9598,8,No,Normal,2025
+C0864,Poblacion,3,Male,3.73,Complete,20660,7,Yes,Normal,2023
+C0865,Poblacion,10,Male,3.23,Complete,6831,7,No,Moderate,2024
+C0866,Poblacion,56,Male,1.89,Complete,14880,9,Yes,Moderate,2024
+C0867,Anilao,56,Female,2.6,Incomplete,26593,5,Yes,Normal,2024
+C0868,Poblacion,41,Male,2.34,Complete,6502,3,Yes,Normal,2023
+C0869,Anilao,31,Male,2.55,Incomplete,9833,5,Yes,Normal,2024
+C0870,San Teodoro,39,Female,3.7,Complete,12934,7,No,Normal,2023
+C0871,Anilao,2,Male,2.87,Incomplete,15083,6,No,Moderate,2024
+C0872,Poblacion,43,Male,3.28,Complete,18842,5,Yes,Normal,2024
+C0873,Sampaguita,7,Male,3.17,Complete,6348,7,Yes,Normal,2025
+C0874,Others,24,Male,2.24,Complete,19058,7,Yes,Moderate,2023
+C0875,Sampaguita,35,Male,2.32,Complete,3973,7,Yes,Normal,2024
+C0876,Poblacion,47,Male,2.74,Complete,4122,4,No,Normal,2023
+C0877,Anilao,39,Female,2.98,Complete,18765,3,No,Normal,2025
+C0878,Anilao,20,Male,2.46,Complete,12601,7,Yes,Normal,2025
+C0879,San Teodoro,52,Female,3.05,Complete,9353,4,Yes,Normal,2024
+C0880,Sampaguita,55,Male,2.87,Complete,2973,7,Yes,Normal,2024
+C0881,Others,35,Male,3.0,Complete,4984,8,Yes,Normal,2025
+C0882,Others,45,Male,3.46,Incomplete,11330,5,Yes,Normal,2024
+C0883,Poblacion,27,Female,3.16,Complete,10712,6,Yes,Normal,2023
+C0884,Poblacion,3,Female,3.74,Complete,12953,5,No,Normal,2023
+C0885,Others,28,Female,2.65,Complete,9494,6,No,Normal,2024
+C0886,San Teodoro,20,Male,2.91,Complete,14198,5,Yes,Normal,2024
+C0887,Others,14,Male,1.88,Complete,11652,5,Yes,Normal,2023
+C0888,Poblacion,29,Female,2.78,Complete,17196,8,Yes,Normal,2025
+C0889,San Teodoro,14,Female,3.26,Complete,5713,5,No,Normal,2025
+C0890,San Teodoro,29,Male,2.07,Complete,22847,8,No,Moderate,2024
+C0891,Others,8,Female,2.41,Complete,4067,5,Yes,Normal,2023
+C0892,Others,26,Male,3.14,Complete,6143,9,Yes,Normal,2023
